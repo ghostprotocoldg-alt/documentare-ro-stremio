@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "ytId": "fz4DS34S39U",
+      "name": "YouTube • redare directă",
+      "description": "Discovery România • sursă oficială"
+    },
+    {
+      "externalUrl": "https://www.youtube.com/watch?v=fz4DS34S39U",
+      "name": "YouTube • deschide extern",
+      "description": "Variantă de rezervă dacă playerul YouTube din Stremio nu pornește."
+    }
+  ]
+}
