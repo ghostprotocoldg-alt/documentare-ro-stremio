@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "ytId": "BG6EGa56PYY",
+      "name": "YouTube • redare directă",
+      "description": "National Geographic România • sursă oficială"
+    },
+    {
+      "externalUrl": "https://www.youtube.com/watch?v=BG6EGa56PYY",
+      "name": "YouTube • deschide extern",
+      "description": "Variantă de rezervă dacă playerul YouTube din Stremio nu pornește."
+    }
+  ]
+}

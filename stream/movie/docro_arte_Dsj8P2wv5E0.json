@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "ytId": "Dsj8P2wv5E0",
+      "name": "YouTube • redare directă",
+      "description": "ARTE.tv Documentare • sursă oficială"
+    },
+    {
+      "externalUrl": "https://www.youtube.com/watch?v=Dsj8P2wv5E0",
+      "name": "YouTube • deschide extern",
+      "description": "Variantă de rezervă dacă playerul YouTube din Stremio nu pornește."
+    }
+  ]
+}
